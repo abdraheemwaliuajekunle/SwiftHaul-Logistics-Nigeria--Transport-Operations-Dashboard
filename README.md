@@ -1,7 +1,7 @@
-# SwiftHaul-Logistics-Nigeria--Transport-Operations-Dashboard
-A complete Transport Data Analysis project — from raw data cleaning to interactive dashboard — built entirely in Microsoft Excel. Covers 600 trips, 10 drivers, 10 vehicles and 13 routes across 2023–2024. Includes KPI cards, Pivot Table analysis, slicers and actionable business recommendations
+# SwiftHaul-Logistics-Nigeria-Transport-Operations-Dashboard
+A complete Transport Data Analysis project - from raw data cleaning to interactive dashboard - built entirely in Microsoft Excel. Covers 600 trips, 10 drivers, 10 vehicles and 13 routes across 2023–2024. Includes KPI cards, Pivot Table analysis, slicers and actionable business recommendations
 
-# 🚛 SwiftHaul Logistics Nigeria — Transport Operations Dashboard
+# 🚛 SwiftHaul Logistics Nigeria - Transport Operations Dashboard
 
 <div align="center">
 
@@ -45,14 +45,14 @@ A complete Transport Data Analysis project — from raw data cleaning to interac
 
 ## 📌 Project Overview
 
-This project presents a full end-to-end data analysis of transport operations for **SwiftHaul Logistics Nigeria** — a fictional industrial logistics company modelled after real-world transport operations in Ogun State, Nigeria.
+This project presents a full end-to-end data analysis of transport operations for **SwiftHaul Logistics Nigeria** - a fictional industrial logistics company modelled after real-world transport operations in Ogun State, Nigeria.
 
 The project covers the complete data analyst workflow:
 
-1. **Data Generation** — A realistic 600-row transport dataset was built from scratch covering January 2023 to December 2024
-2. **Data Cleaning** — Raw data was cleaned to resolve missing values, inconsistencies and formatting issues
-3. **Data Analysis** — 20 business questions were answered across 5 departments using Excel Pivot Tables
-4. **Data Visualisation** — An interactive dashboard was built with slicers, KPI cards and charts
+1. **Data Generation** - A realistic 600-row transport dataset was built from scratch covering January 2023 to December 2024
+2. **Data Cleaning** - Raw data was cleaned to resolve missing values, inconsistencies and formatting issues
+3. **Data Analysis** - 20 business questions were answered across 5 departments using Excel Pivot Tables
+4. **Data Visualisation** - An interactive dashboard was built with slicers, KPI cards and charts
 
 > This project was developed as a portfolio piece to demonstrate practical data analysis skills relevant to a Transport Data Analyst role in the logistics and supply chain industry.
 
@@ -145,11 +145,11 @@ The raw dataset contained several issues that were resolved before analysis:
 
 | Column | Issue | Resolution |
 |---|---|---|
-| Travel_Time_Minutes | Blank for cancelled trips | Filled with 0 — cancelled trips have zero travel time |
-| Fuel_Consumed_Litres | Blank for cancelled trips | Filled with 0 — cancelled trips used no fuel |
-| Fuel_Cost_NGN | Blank for cancelled trips | Filled with 0 — no fuel cost incurred |
-| Cargo_Weight_KG | Blank for Bus trips | Filled with 0 — buses carry personnel not cargo |
-| Delay_Minutes | Blank for non-delayed trips | Filled with 0 — no delay occurred |
+| Travel_Time_Minutes | Blank for cancelled trips | Filled with 0 - cancelled trips have zero travel time |
+| Fuel_Consumed_Litres | Blank for cancelled trips | Filled with 0 - cancelled trips used no fuel |
+| Fuel_Cost_NGN | Blank for cancelled trips | Filled with 0 - no fuel cost incurred |
+| Cargo_Weight_KG | Blank for Bus trips | Filled with 0 - buses carry personnel not cargo |
+| Delay_Minutes | Blank for non-delayed trips | Filled with 0 - no delay occurred |
 | Delay_Reason | Blank for on-time trips | Filled with "No Delay" for formula compatibility |
 
 ### Calculated Column Added
@@ -164,8 +164,8 @@ This calculates **KM per litre** for every trip, enabling fuel efficiency analys
 
 ### Cleaning Principles Applied
 
-- **Nulls were not deleted blindly** — every blank was investigated before a decision was made
-- **Raw_Data sheet was preserved** — all cleaning was done on a separate Clean_Data sheet
+- **Nulls were not deleted blindly** - every blank was investigated before a decision was made
+- **Raw_Data sheet was preserved** - all cleaning was done on a separate Clean_Data sheet
 - **Cancelled trips were excluded** from averages (travel time, fuel cost, efficiency) to avoid distorting results
 
 ---
@@ -414,7 +414,7 @@ All 20 questions were answered using **Excel Pivot Tables** filtered to the last
 <img width="435" height="332" alt="image" src="https://github.com/user-attachments/assets/b48c62fb-bd51-4e4c-bd0a-544d99782c9a" />
 
 
-> **66% of delays are within the company's control** — vehicle related and human related causes combined
+> **66% of delays are within the company's control** - vehicle related and human related causes combined
 
 ---
 
@@ -474,31 +474,31 @@ All 20 questions were answered using **Excel Pivot Tables** filtered to the last
 ## 💡 Key Findings & Insights
 
 ### Operations
-- Only **54.87% of trips were completed** successfully — nearly 1 in 2 trips fails
+- Only **54.87% of trips were completed** successfully - nearly 1 in 2 trips fails
 - **Agbara → Ikorodu** is the busiest route with 36 trips in 2024
-- **34.41% of all trips** were either delayed or cancelled — a critical operational concern
+- **34.41% of all trips** were either delayed or cancelled - a critical operational concern
 
 ### Fleet Management
-- **100% of the fleet requires maintenance** — all 10 vehicles flagged
+- **100% of the fleet requires maintenance** - all 10 vehicles flagged
 - Trucks dominate usage at **39.9%** of all trips but are the least fuel efficient
 - **DAF XF** consumes the most fuel at 1,104.30 litres annually
 
 ### Finance
 - Total fuel expenditure in 2024: **₦6,430,609.79**
 - Trucks alone consume **64.6% of the total fuel budget**
-- **Agbara → Ore** is the most expensive route at ₦1,445,677.51 — 22.5% of total fuel spend
+- **Agbara → Ore** is the most expensive route at ₦1,445,677.51 - 22.5% of total fuel spend
 - August is the peak spending month; October the lowest
 
 ### Driver Performance
-- **Akin Olatunji** is the strongest driver — most completed trips, most distance covered, low delay duration
+- **Akin Olatunji** is the strongest driver - most completed trips, most distance covered, low delay duration
 - **Rotimi Adeleke** has the highest delay rate at 41.94%
 - **Biodun Falode** has the longest average delay at 189.8 minutes
 - **Musa Aliyu** is the most reliable driver at only 13.33% delay rate
 
 ### Logistics
-- **Vehicle Breakdown** is the top delay cause at 21.70% — directly linked to 100% fleet maintenance backlog
+- **Vehicle Breakdown** is the top delay cause at 21.70% - directly linked to 100% fleet maintenance backlog
 - **66% of all delays** are within the company's control
-- **Personnel movement** accounts for 27.92% of all trips — the largest single cargo category despite generating no revenue
+- **Personnel movement** accounts for 27.92% of all trips - the largest single cargo category despite generating no revenue
 - **Pickups are 3.4x more fuel efficient** than Trucks at 8.43 KM/litre vs 2.51 KM/litre
 
 ---
@@ -516,16 +516,16 @@ The interactive dashboard was built entirely in Microsoft Excel and includes:
 | Total Cargo Delivered | 645,582.43 KG |
 
 ### Interactive Charts
-- **Monthly Fuel Expenditure** — Line chart showing 12-month cost trend
-- **Delay Reasons** — Horizontal bar chart ranking all delay causes
-- **Fuel Efficiency By Vehicle Type** — Bar chart comparing KM per litre
-- **Trips By Status** — Bar chart showing trip outcome distribution
+- **Monthly Fuel Expenditure** - Line chart showing 12-month cost trend
+- **Delay Reasons** - Horizontal bar chart ranking all delay causes
+- **Fuel Efficiency By Vehicle Type** - Bar chart comparing KM per litre
+- **Trips By Status** - Bar chart showing trip outcome distribution
 
 ### Slicers & Filters
-- **Vehicle Type Slicer** — Filter all charts by Truck, Van, Pickup or Bus
-- **Driver Name Slicer** — Drill into any individual driver's performance
-- **Trip Status Slicer** — Focus on Completed, Delayed or Cancelled trips
-- **Timeline Filter** — Filter by year or month dynamically
+- **Vehicle Type Slicer** - Filter all charts by Truck, Van, Pickup or Bus
+- **Driver Name Slicer** - Drill into any individual driver's performance
+- **Trip Status Slicer** - Focus on Completed, Delayed or Cancelled trips
+- **Timeline Filter** - Filter by year or month dynamically
 
 ---
 
@@ -546,10 +546,10 @@ This single route accounts for 22.5% of total annual fuel expenditure. Consolida
 Rotimi Adeleke (41.94% delay rate) and Ifeanyi Nwosu (40.00%) are significantly underperforming. Coaching from top performer Musa Aliyu (13.33% delay rate) should be explored.
 
 **5. Reduce Personnel Trips**
-Personnel movement accounts for 27.92% of all trips — the largest category — yet generates no revenue. Introducing dedicated scheduled shuttle services instead of individual trip requests would free up vehicles for cargo operations.
+Personnel movement accounts for 27.92% of all trips - the largest category - yet generates no revenue. Introducing dedicated scheduled shuttle services instead of individual trip requests would free up vehicles for cargo operations.
 
 **6. Focus on the Agbara → Ikeja Route**
-With a 40% delay rate — the highest of any route — this corridor needs immediate attention. Investigate whether timing, traffic patterns or driver assignment is the primary cause.
+With a 40% delay rate — the highest of any route - this corridor needs immediate attention. Investigate whether timing, traffic patterns or driver assignment is the primary cause.
 
 ---
 
