@@ -583,7 +583,6 @@ SwiftHaul_Transport_Analysis/
 6. **Navigate** to the **Analysis** sheet to see all 20 Pivot Table answers
 7. **Navigate** to the **Business_Questions** sheet to see the full list of stakeholder questions
 
-> ⚠️ **Note:** If Pivot Tables show errors on opening, click **Data → Refresh All** to reconnect them to the source data.
 
 ---
 
